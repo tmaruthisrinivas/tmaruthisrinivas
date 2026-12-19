@@ -23,5 +23,5 @@ All demo projects use **synthetic data**.
 Freelance and part-time work in **data cleaning, reporting automation and compliance-related data tasks**, in Finland or remote.
 
 - **Languages:** English
-- **Location:** Vaasa, Finland
+- **Location:** Espoo, Finland
 - **LinkedIn:** [Maruthi Srinivas Tella](https://www.linkedin.com/in/maruthi-srinivas-tella-896557226/)
