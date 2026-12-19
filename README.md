@@ -10,7 +10,6 @@ I combine **compliance know-how** with **data automation**: turning messy, repet
 | [cafe-sales-cleanup](https://github.com/tmaruthisrinivas/cafe-sales-cleanup) | Cleans a messy sales export (mixed date formats, typos, duplicates) and produces an Excel report and dashboard, with every fix logged |
 | [weekly-sales-report](https://github.com/tmaruthisrinivas/weekly-sales-report) | Creates a ready-to-send weekly report with week-on-week comparison and a plain-language summary |
 | [inbox-triage-assistant](https://github.com/tmaruthisrinivas/inbox-triage-assistant) | Sorts messages, drafts replies (never sends) and asks a human when unsure. Includes an honest test of its limits |
-
 | [aml-transaction-monitoring-demo](https://github.com/tmaruthisrinivas/aml-transaction-monitoring-demo) | Four transparent AML-style rules (structuring, pass-through, high-risk corridor, dormant reactivation) that produce a ranked analyst alert queue, tested against a hidden answer key with false positives reported honestly |
 
 All demo projects use **synthetic data**.
@@ -23,6 +22,6 @@ All demo projects use **synthetic data**.
 ## Looking for
 Freelance and part-time work in **data cleaning, reporting automation and compliance-related data tasks**, in Finland or remote.
 
-**Languages:** English
-**Location:** Vaasa, Finland
-**LinkedIn:** [Maruthi Srinivas Tella](https://www.linkedin.com/in/maruthi-srinivas-tella-896557226/)
+- **Languages:** English
+- **Location:** Vaasa, Finland
+- **LinkedIn:** [Maruthi Srinivas Tella](https://www.linkedin.com/in/maruthi-srinivas-tella-896557226/)
